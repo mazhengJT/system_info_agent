@@ -7,7 +7,7 @@ homepage: https://github.com/thurain11/system_info_agent/tree/master
 issue_tracker: https://github.com/thurain11/system_info_agent/issues
 
 environment:
-  sdk: ^3.7.3
+  sdk: ^3.5.1
   flutter: '>=3.3.0'
 
 dependencies:
